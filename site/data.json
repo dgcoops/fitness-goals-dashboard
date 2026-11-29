@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:07+00:00",
+ "generated": "2026-11-29T13:28+00:00",
  "final_day": "2027-10-17",
  "week": {
   "start": "2026-11-23",
@@ -485,9 +485,9 @@
  ],
  "tiles": {
   "weight": {
-   "value": 106.5,
+   "value": 106.6,
    "prev": 106.3,
-   "delta": 0.2
+   "delta": 0.3
   },
   "bodyfat": {
    "value": 26.8,
@@ -540,9 +540,9 @@
    "area": "Body",
    "unit": "kg",
    "start": 106.58,
-   "current": 106.5,
+   "current": 106.6,
    "target": 95.0,
-   "pct": 1,
+   "pct": 0,
    "pace": 6,
    "basis": "Withings on Mon 9 Nov",
    "start_date": "2026-11-08",
@@ -821,6 +821,15 @@
     "avg_fat": 26.8,
     "fat_mass": 28.9,
     "lean": 77.55
+   },
+   {
+    "date": "2026-11-29",
+    "kg": 107.37,
+    "fat": 26.35,
+    "avg_kg": 106.6,
+    "avg_fat": 26.8,
+    "fat_mass": 28.29,
+    "lean": 79.08
    }
   ],
   "lifts": {
