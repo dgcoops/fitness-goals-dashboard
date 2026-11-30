@@ -4831,5 +4831,370 @@
   "start_time": "2026-11-27T16:30:36+00:00",
   "title": "Full Body 3",
   "updated_at": "2026-11-27T17:09:25.479Z"
+ },
+ {
+  "created_at": "2026-11-30T13:06:12.195Z",
+  "description": "",
+  "end_time": "2026-11-30T13:06:06+00:00",
+  "exercises": [
+   {
+    "exercise_template_id": "0222DB42",
+    "index": 0,
+    "notes": null,
+    "sets": [
+     {
+      "custom_metric": null,
+      "distance_meters": 1000,
+      "duration_seconds": 238,
+      "index": 0,
+      "reps": null,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     }
+    ],
+    "superset_id": null,
+    "title": "Rowing Machine"
+   },
+   {
+    "exercise_template_id": "D04AC939",
+    "index": 1,
+    "notes": null,
+    "sets": [
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 0,
+      "reps": 8,
+      "rpe": null,
+      "type": "warmup",
+      "weight_kg": 20
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 1,
+      "reps": 5,
+      "rpe": null,
+      "type": "warmup",
+      "weight_kg": 40
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 2,
+      "reps": 5,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 70
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 3,
+      "reps": 5,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 70
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 4,
+      "reps": 5,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 70
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 5,
+      "reps": 5,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 70
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 6,
+      "reps": 5,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 70
+     }
+    ],
+    "superset_id": null,
+    "title": "Squat (Barbell)"
+   },
+   {
+    "exercise_template_id": "79D0BB3A",
+    "index": 2,
+    "notes": null,
+    "sets": [
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 0,
+      "reps": 12,
+      "rpe": null,
+      "type": "warmup",
+      "weight_kg": 20
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 1,
+      "reps": 5,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 55
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 2,
+      "reps": 6,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 55
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 3,
+      "reps": 6,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 55
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 4,
+      "reps": 6,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 55
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 5,
+      "reps": 6,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 55
+     }
+    ],
+    "superset_id": null,
+    "title": "Bench Press (Barbell)"
+   },
+   {
+    "exercise_template_id": "0393F233",
+    "index": 3,
+    "notes": null,
+    "sets": [
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 0,
+      "reps": 6,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 50
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 1,
+      "reps": 8,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 40
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 2,
+      "reps": 8,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 40
+     }
+    ],
+    "superset_id": null,
+    "title": "Seated Cable Row - V Grip (Cable)"
+   },
+   {
+    "exercise_template_id": "37FCC2BB",
+    "index": 4,
+    "notes": null,
+    "sets": [
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 0,
+      "reps": 12,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 20
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 1,
+      "reps": 12,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 20
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 2,
+      "reps": 12,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": 20
+     }
+    ],
+    "superset_id": null,
+    "title": "Bicep Curl (Dumbbell)"
+   },
+   {
+    "exercise_template_id": "06745E58",
+    "index": 5,
+    "notes": null,
+    "sets": [
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 0,
+      "reps": 12,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 1,
+      "reps": 12,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 2,
+      "reps": 12,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     }
+    ],
+    "superset_id": null,
+    "title": "Standing Calf Raise"
+   },
+   {
+    "exercise_template_id": "C6C9B8A0",
+    "index": 6,
+    "notes": null,
+    "sets": [
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": 61,
+      "index": 0,
+      "reps": null,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": 61,
+      "index": 1,
+      "reps": null,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": 63,
+      "index": 2,
+      "reps": null,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     }
+    ],
+    "superset_id": null,
+    "title": "Plank"
+   },
+   {
+    "exercise_template_id": "4F5866F8",
+    "index": 7,
+    "notes": null,
+    "sets": [
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 0,
+      "reps": 12,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     },
+     {
+      "custom_metric": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "index": 1,
+      "reps": 12,
+      "rpe": null,
+      "type": "normal",
+      "weight_kg": null
+     }
+    ],
+    "superset_id": null,
+    "title": "Back Extension (Hyperextension)"
+   }
+  ],
+  "id": "1ca4bf95-ed30-45fb-b779-6fb3c4f97c03",
+  "media": [],
+  "routine_id": null,
+  "start_time": "2026-11-30T12:09:27+00:00",
+  "title": "Full Body 1",
+  "updated_at": "2026-11-30T13:06:12.195Z"
  }
 ]

@@ -1,11 +1,73 @@
 {
- "generated": "2026-11-29T13:28+00:00",
+ "generated": "2026-11-30T15:35+00:00",
  "final_day": "2027-10-17",
  "week": {
-  "start": "2026-11-23",
-  "end": "2026-11-29"
+  "start": "2026-11-30",
+  "end": "2026-12-06"
  },
  "plan_weeks": [
+  {
+   "start": "2026-11-30",
+   "counts": true,
+   "days": [
+    {
+     "date": "2026-11-30",
+     "day": "Mon",
+     "gym_planned": true,
+     "gym_done": true,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-01",
+     "day": "Tue",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-02",
+     "day": "Wed",
+     "gym_planned": true,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-03",
+     "day": "Thu",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-04",
+     "day": "Fri",
+     "gym_planned": true,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-05",
+     "day": "Sat",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-06",
+     "day": "Sun",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    }
+   ]
+  },
   {
    "start": "2026-11-23",
    "counts": true,
@@ -67,107 +129,9 @@
      "run_done": false
     }
    ]
-  },
-  {
-   "start": "2026-11-16",
-   "counts": true,
-   "days": [
-    {
-     "date": "2026-11-16",
-     "day": "Mon",
-     "gym_planned": true,
-     "gym_done": true,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-11-17",
-     "day": "Tue",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": true
-    },
-    {
-     "date": "2026-11-18",
-     "day": "Wed",
-     "gym_planned": true,
-     "gym_done": true,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-11-19",
-     "day": "Thu",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": true
-    },
-    {
-     "date": "2026-11-20",
-     "day": "Fri",
-     "gym_planned": true,
-     "gym_done": true,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-11-21",
-     "day": "Sat",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": true
-    },
-    {
-     "date": "2026-11-22",
-     "day": "Sun",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": false,
-     "run_done": false
-    }
-   ]
   }
  ],
  "calendar": [
-  {
-   "date": "2026-10-19",
-   "items": []
-  },
-  {
-   "date": "2026-10-20",
-   "items": []
-  },
-  {
-   "date": "2026-10-21",
-   "items": []
-  },
-  {
-   "date": "2026-10-22",
-   "items": []
-  },
-  {
-   "date": "2026-10-23",
-   "items": []
-  },
-  {
-   "date": "2026-10-24",
-   "items": [
-    {
-     "kind": "ride",
-     "title": "Ride",
-     "name": "Singapore Cycling",
-     "minutes": 129,
-     "km": 66.7
-    }
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "items": []
-  },
   {
    "date": "2026-10-26",
    "items": []
@@ -481,55 +445,91 @@
   {
    "date": "2026-11-29",
    "items": []
+  },
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "kind": "gym",
+     "title": "Full Body 1",
+     "minutes": 57,
+     "sets": 25,
+     "kg": 5005
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "items": []
+  },
+  {
+   "date": "2026-12-02",
+   "items": []
+  },
+  {
+   "date": "2026-12-03",
+   "items": []
+  },
+  {
+   "date": "2026-12-04",
+   "items": []
+  },
+  {
+   "date": "2026-12-05",
+   "items": []
+  },
+  {
+   "date": "2026-12-06",
+   "items": []
   }
  ],
  "tiles": {
   "weight": {
-   "value": 106.6,
-   "prev": 106.3,
-   "delta": 0.3
+   "value": 107.7,
+   "prev": 106.6,
+   "delta": 1.1
   },
   "bodyfat": {
-   "value": 26.8,
-   "prev": 26.4,
-   "delta": 0.4
+   "value": 26.3,
+   "prev": 26.8,
+   "delta": -0.5
   },
   "distance": {
-   "value": 16.7,
-   "prev": 14.2,
-   "pct": 18
+   "value": 0,
+   "prev": 16.7,
+   "pct": -100
   },
   "gym": {
-   "value": 3,
+   "value": 1,
    "prev": 3,
    "planned": 3,
-   "total": 9,
+   "total": 10,
    "connected": true
   },
   "lifts": [
    {
     "id": "squat",
     "name": "Squat",
-    "value": 65.0,
-    "prev": 55.0,
-    "delta": 10.0,
+    "value": 70.0,
+    "prev": 65.0,
+    "delta": 5.0,
     "last_known": null
    },
    {
     "id": "bench",
     "name": "Bench",
     "value": 55.0,
-    "prev": 50.0,
-    "delta": 5.0,
+    "prev": 55.0,
+    "delta": 0.0,
     "last_known": null
    },
    {
     "id": "deadlift",
     "name": "Deadlift",
-    "value": 80.0,
-    "prev": 75.0,
-    "delta": 5.0,
-    "last_known": null
+    "value": null,
+    "prev": 80.0,
+    "delta": null,
+    "last_known": 80.0
    }
   ]
  },
@@ -540,7 +540,7 @@
    "area": "Body",
    "unit": "kg",
    "start": 106.58,
-   "current": 106.6,
+   "current": 106.7,
    "target": 95.0,
    "pct": 0,
    "pace": 6,
@@ -555,9 +555,9 @@
    "area": "Body",
    "unit": "%",
    "start": 27.88,
-   "current": 26.8,
+   "current": 26.7,
    "target": 10.0,
-   "pct": 6,
+   "pct": 7,
    "pace": 6,
    "basis": "Withings on Mon 9 Nov",
    "start_date": "2026-11-08",
@@ -585,9 +585,9 @@
    "area": "Strength",
    "unit": "kg",
    "start": 40.0,
-   "current": 65.0,
+   "current": 70.0,
    "target": 142.5,
-   "pct": 24,
+   "pct": 29,
    "pace": 6,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
@@ -633,7 +633,7 @@
    "current": 8100.0,
    "target": 6300.0,
    "pct": 0,
-   "pace": 6,
+   "pace": 7,
    "basis": "Starting time",
    "start_date": "2026-11-08",
    "deadline": "2027-10-10",
@@ -830,6 +830,15 @@
     "avg_fat": 26.8,
     "fat_mass": 28.29,
     "lean": 79.08
+   },
+   {
+    "date": "2026-11-30",
+    "kg": 107.73,
+    "fat": 26.32,
+    "avg_kg": 106.7,
+    "avg_fat": 26.7,
+    "fat_mass": 28.36,
+    "lean": 79.37
    }
   ],
   "lifts": {
@@ -863,6 +872,11 @@
      "date": "2026-11-27",
      "kg": 65.0,
      "e1rm": 75.8
+    },
+    {
+     "date": "2026-11-30",
+     "kg": 70.0,
+     "e1rm": 81.7
     }
    ],
    "bench": [
@@ -880,6 +894,11 @@
      "date": "2026-11-25",
      "kg": 55.0,
      "e1rm": 67.8
+    },
+    {
+     "date": "2026-11-30",
+     "kg": 55.0,
+     "e1rm": 66.0
     }
    ],
    "deadlift": [
@@ -926,6 +945,10 @@
    {
     "week": "2026-11-23",
     "visits": 3
+   },
+   {
+    "week": "2026-11-30",
+    "visits": 1
    }
   ]
  },
