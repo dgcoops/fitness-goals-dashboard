@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:44+00:00",
+ "generated": "2026-12-02T21:24+00:00",
  "final_day": "2027-10-17",
  "week": {
   "start": "2026-11-30",
@@ -30,7 +30,7 @@
      "date": "2026-12-02",
      "day": "Wed",
      "gym_planned": true,
-     "gym_done": false,
+     "gym_done": true,
      "run_planned": false,
      "run_done": false
     },
@@ -472,7 +472,15 @@
   },
   {
    "date": "2026-12-02",
-   "items": []
+   "items": [
+    {
+     "kind": "gym",
+     "title": "Full Body 2",
+     "minutes": 40,
+     "sets": 17,
+     "kg": 5026
+    }
+   ]
   },
   {
    "date": "2026-12-03",
@@ -493,14 +501,14 @@
  ],
  "tiles": {
   "weight": {
-   "value": 107.7,
+   "value": 107.1,
    "prev": 106.6,
-   "delta": 1.1
+   "delta": 0.5
   },
   "bodyfat": {
-   "value": 26.3,
+   "value": 26.9,
    "prev": 26.8,
-   "delta": -0.5
+   "delta": 0.1
   },
   "distance": {
    "value": 4.6,
@@ -508,10 +516,10 @@
    "pct": -72
   },
   "gym": {
-   "value": 1,
+   "value": 2,
    "prev": 3,
    "planned": 3,
-   "total": 10,
+   "total": 11,
    "connected": true
   },
   "lifts": [
@@ -534,10 +542,10 @@
    {
     "id": "deadlift",
     "name": "Deadlift",
-    "value": null,
+    "value": 90.0,
     "prev": 80.0,
-    "delta": null,
-    "last_known": 80.0
+    "delta": 10.0,
+    "last_known": null
    }
   ]
  },
@@ -563,9 +571,9 @@
    "area": "Body",
    "unit": "%",
    "start": 27.88,
-   "current": 26.7,
+   "current": 26.9,
    "target": 10.0,
-   "pct": 7,
+   "pct": 5,
    "pace": 7,
    "basis": "Withings on Mon 9 Nov",
    "start_date": "2026-11-08",
@@ -608,9 +616,9 @@
    "area": "Strength",
    "unit": "kg",
    "start": 60.0,
-   "current": 80.0,
+   "current": 90.0,
    "target": 190.0,
-   "pct": 15,
+   "pct": 23,
    "pace": 7,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
@@ -847,6 +855,15 @@
     "avg_fat": 26.7,
     "fat_mass": 28.36,
     "lean": 79.37
+   },
+   {
+    "date": "2026-12-02",
+    "kg": 106.53,
+    "fat": 27.45,
+    "avg_kg": 106.7,
+    "avg_fat": 26.9,
+    "fat_mass": 29.24,
+    "lean": 77.29
    }
   ],
   "lifts": {
@@ -924,6 +941,11 @@
      "date": "2026-11-25",
      "kg": 80.0,
      "e1rm": 93.3
+    },
+    {
+     "date": "2026-12-02",
+     "kg": 90.0,
+     "e1rm": 105.0
     }
    ]
   },
@@ -956,7 +978,7 @@
    },
    {
     "week": "2026-11-30",
-    "visits": 1
+    "visits": 2
    }
   ]
  },
