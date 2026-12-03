@@ -88,6 +88,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "RECOVERY",
+  "vO2MaxValue": 49.0,
   "vigorousIntensityMinutes": 0,
   "waterEstimated": 107.0
  },
@@ -236,6 +237,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "AEROBIC_BASE",
+  "vO2MaxValue": 49.0,
   "vigorousIntensityMinutes": 29,
   "waterEstimated": 500.0
  },
@@ -607,6 +609,7 @@
   },
   "trainingEffectLabel": "AEROBIC_BASE",
   "trainingStressScore": 113.9000015258789,
+  "vO2MaxValue": 48.0,
   "vigorousIntensityMinutes": 83,
   "waterEstimated": 1909.0
  },
@@ -859,6 +862,7 @@
   },
   "trainingEffectLabel": "AEROBIC_BASE",
   "trainingStressScore": 129.6999969482422,
+  "vO2MaxValue": 49.0,
   "vigorousIntensityMinutes": 53,
   "waterConsumed": 1500.0,
   "waterEstimated": 1617.0
@@ -1213,6 +1217,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "TEMPO",
+  "vO2MaxValue": 48.0,
   "vigorousIntensityMinutes": 24,
   "waterEstimated": 438.0
  },
@@ -1360,6 +1365,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "RECOVERY",
+  "vO2MaxValue": 48.0,
   "vigorousIntensityMinutes": 19,
   "waterEstimated": 350.0
  },
@@ -1507,6 +1513,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "AEROBIC_BASE",
+  "vO2MaxValue": 48.0,
   "vigorousIntensityMinutes": 23,
   "waterEstimated": 416.0
  },
@@ -1655,6 +1662,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "AEROBIC_BASE",
+  "vO2MaxValue": 48.0,
   "vigorousIntensityMinutes": 26,
   "waterEstimated": 487.0
  },
@@ -1802,6 +1810,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "AEROBIC_BASE",
+  "vO2MaxValue": 48.0,
   "vigorousIntensityMinutes": 24,
   "waterEstimated": 428.0
  },
@@ -1949,6 +1958,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "AEROBIC_BASE",
+  "vO2MaxValue": 48.0,
   "vigorousIntensityMinutes": 27,
   "waterEstimated": 480.0
  },
@@ -2241,6 +2251,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "TEMPO",
+  "vO2MaxValue": 49.0,
   "vigorousIntensityMinutes": 24,
   "waterEstimated": 433.0
  },
@@ -2536,6 +2547,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "AEROBIC_BASE",
+  "vO2MaxValue": 49.0,
   "vigorousIntensityMinutes": 32,
   "waterEstimated": 553.0
  },
@@ -2721,6 +2733,7 @@
    "summarizedDiveGases": []
   },
   "trainingEffectLabel": "AEROBIC_BASE",
+  "vO2MaxValue": 49.0,
   "vigorousIntensityMinutes": 40,
   "waterEstimated": 691.0
  },
