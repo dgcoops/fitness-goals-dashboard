@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T03:55+00:00",
+ "generated": "2026-12-03T20:36+00:00",
  "final_day": "2027-10-17",
  "week": {
   "start": "2026-11-30",
@@ -40,7 +40,7 @@
      "gym_planned": false,
      "gym_done": false,
      "run_planned": true,
-     "run_done": false
+     "run_done": true
     },
     {
      "date": "2026-12-04",
@@ -484,7 +484,15 @@
   },
   {
    "date": "2026-12-03",
-   "items": []
+   "items": [
+    {
+     "kind": "run",
+     "title": "Run",
+     "name": "Bedford Running",
+     "minutes": 38,
+     "km": 6.0
+    }
+   ]
   },
   {
    "date": "2026-12-04",
@@ -506,14 +514,14 @@
    "delta": 0.5
   },
   "bodyfat": {
-   "value": 26.9,
+   "value": 26.8,
    "prev": 26.8,
-   "delta": 0.1
+   "delta": 0.0
   },
   "distance": {
-   "value": 4.6,
+   "value": 10.6,
    "prev": 16.7,
-   "pct": -72
+   "pct": -37
   },
   "gym": {
    "value": 2,
@@ -556,7 +564,7 @@
    "area": "Body",
    "unit": "kg",
    "start": 106.58,
-   "current": 106.7,
+   "current": 106.8,
    "target": 95.0,
    "pct": 0,
    "pace": 7,
@@ -571,9 +579,9 @@
    "area": "Body",
    "unit": "%",
    "start": 27.88,
-   "current": 26.9,
+   "current": 26.8,
    "target": 10.0,
-   "pct": 5,
+   "pct": 6,
    "pace": 7,
    "basis": "Withings on Mon 9 Nov",
    "start_date": "2026-11-08",
@@ -864,6 +872,15 @@
     "avg_fat": 26.9,
     "fat_mass": 29.24,
     "lean": 77.29
+   },
+   {
+    "date": "2026-12-03",
+    "kg": 106.98,
+    "fat": 26.75,
+    "avg_kg": 106.8,
+    "avg_fat": 26.8,
+    "fat_mass": 28.62,
+    "lean": 78.36
    }
   ],
   "lifts": {
