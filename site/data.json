@@ -1,11 +1,73 @@
 {
- "generated": "2026-12-06T13:36+00:00",
+ "generated": "2026-12-07T15:31+00:00",
  "final_day": "2027-10-17",
  "week": {
-  "start": "2026-11-30",
-  "end": "2026-12-06"
+  "start": "2026-12-07",
+  "end": "2026-12-13"
  },
  "plan_weeks": [
+  {
+   "start": "2026-12-07",
+   "counts": true,
+   "days": [
+    {
+     "date": "2026-12-07",
+     "day": "Mon",
+     "gym_planned": true,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-08",
+     "day": "Tue",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-09",
+     "day": "Wed",
+     "gym_planned": true,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-10",
+     "day": "Thu",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-11",
+     "day": "Fri",
+     "gym_planned": true,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-12",
+     "day": "Sat",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-13",
+     "day": "Sun",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    }
+   ]
+  },
   {
    "start": "2026-11-30",
    "counts": true,
@@ -67,114 +129,9 @@
      "run_done": false
     }
    ]
-  },
-  {
-   "start": "2026-11-23",
-   "counts": true,
-   "days": [
-    {
-     "date": "2026-11-23",
-     "day": "Mon",
-     "gym_planned": true,
-     "gym_done": true,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-11-24",
-     "day": "Tue",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": true
-    },
-    {
-     "date": "2026-11-25",
-     "day": "Wed",
-     "gym_planned": true,
-     "gym_done": true,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-11-26",
-     "day": "Thu",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": true
-    },
-    {
-     "date": "2026-11-27",
-     "day": "Fri",
-     "gym_planned": true,
-     "gym_done": true,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-11-28",
-     "day": "Sat",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": true
-    },
-    {
-     "date": "2026-11-29",
-     "day": "Sun",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": false,
-     "run_done": false
-    }
-   ]
   }
  ],
  "calendar": [
-  {
-   "date": "2026-10-26",
-   "items": []
-  },
-  {
-   "date": "2026-10-27",
-   "items": [
-    {
-     "kind": "ride",
-     "title": "Ride",
-     "name": "Singapore Road Cycling",
-     "minutes": 115,
-     "km": 60.2
-    },
-    {
-     "kind": "ride",
-     "title": "Ride",
-     "name": "Singapore Cycling",
-     "minutes": 10,
-     "km": 3.8
-    }
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "items": []
-  },
-  {
-   "date": "2026-10-29",
-   "items": []
-  },
-  {
-   "date": "2026-10-30",
-   "items": []
-  },
-  {
-   "date": "2026-10-31",
-   "items": []
-  },
-  {
-   "date": "2026-11-01",
-   "items": []
-  },
   {
    "date": "2026-11-02",
    "items": []
@@ -505,27 +462,55 @@
   {
    "date": "2026-12-06",
    "items": []
+  },
+  {
+   "date": "2026-12-07",
+   "items": []
+  },
+  {
+   "date": "2026-12-08",
+   "items": []
+  },
+  {
+   "date": "2026-12-09",
+   "items": []
+  },
+  {
+   "date": "2026-12-10",
+   "items": []
+  },
+  {
+   "date": "2026-12-11",
+   "items": []
+  },
+  {
+   "date": "2026-12-12",
+   "items": []
+  },
+  {
+   "date": "2026-12-13",
+   "items": []
   }
  ],
  "tiles": {
   "weight": {
-   "value": 107.1,
-   "prev": 106.6,
-   "delta": 0.5
+   "value": null,
+   "prev": 107.1,
+   "delta": null
   },
   "bodyfat": {
-   "value": 26.8,
+   "value": null,
    "prev": 26.8,
-   "delta": 0.0
+   "delta": null
   },
   "distance": {
-   "value": 10.6,
-   "prev": 16.7,
-   "pct": -37
+   "value": 0,
+   "prev": 10.6,
+   "pct": -100
   },
   "gym": {
-   "value": 2,
-   "prev": 3,
+   "value": 0,
+   "prev": 2,
    "planned": 3,
    "total": 11,
    "connected": true
@@ -534,26 +519,26 @@
    {
     "id": "squat",
     "name": "Squat",
-    "value": 70.0,
-    "prev": 65.0,
-    "delta": 5.0,
-    "last_known": null
+    "value": null,
+    "prev": 70.0,
+    "delta": null,
+    "last_known": 70.0
    },
    {
     "id": "bench",
     "name": "Bench",
-    "value": 55.0,
+    "value": null,
     "prev": 55.0,
-    "delta": 0.0,
-    "last_known": null
+    "delta": null,
+    "last_known": 55.0
    },
    {
     "id": "deadlift",
     "name": "Deadlift",
-    "value": 90.0,
-    "prev": 80.0,
-    "delta": 10.0,
-    "last_known": null
+    "value": null,
+    "prev": 90.0,
+    "delta": null,
+    "last_known": 90.0
    }
   ]
  },
@@ -657,7 +642,7 @@
    "current": 8100.0,
    "target": 6300.0,
    "pct": 0,
-   "pace": 8,
+   "pace": 9,
    "basis": "Starting time",
    "start_date": "2026-11-08",
    "deadline": "2027-10-10",
@@ -996,6 +981,10 @@
    {
     "week": "2026-11-30",
     "visits": 2
+   },
+   {
+    "week": "2026-12-07",
+    "visits": 0
    }
   ]
  },
