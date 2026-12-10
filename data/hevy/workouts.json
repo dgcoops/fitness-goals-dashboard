@@ -8,6 +8,13 @@
     "exercise_template_id": "50DFDFAB",
     "index": 0,
     "notes": "15x20kg warmup set",
+    "pinned_notes": [
+     {
+      "content": "15x20kg warmup set",
+      "created_at": "2025-04-07T07:11:06.246Z",
+      "id": "83880c0d-cef8-4577-8d31-ed79912c391d"
+     }
+    ],
     "sets": [
      {
       "custom_metric": 0,
@@ -57,6 +64,13 @@
     "exercise_template_id": "3601968B",
     "index": 1,
     "notes": "Used machine",
+    "pinned_notes": [
+     {
+      "content": "Used machine",
+      "created_at": "2025-04-07T07:11:06.246Z",
+      "id": "4b17dcac-b144-4c2c-bb5d-54046d468b2d"
+     }
+    ],
     "sets": [
      {
       "custom_metric": 0,
@@ -96,6 +110,7 @@
     "exercise_template_id": "422B08F1",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": 0,
@@ -135,6 +150,7 @@
     "exercise_template_id": "6AC96645",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": 0,
@@ -174,6 +190,7 @@
     "exercise_template_id": "94B7239B",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": 0,
@@ -213,6 +230,7 @@
     "exercise_template_id": "21310F5F",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": 0,
@@ -265,6 +283,7 @@
     "exercise_template_id": "C6272009",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -324,6 +343,7 @@
     "exercise_template_id": "2C37EC5E",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -363,6 +383,7 @@
     "exercise_template_id": "0393F233",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -402,6 +423,7 @@
     "exercise_template_id": "BE640BA0",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -441,6 +463,7 @@
     "exercise_template_id": "ABEC557F",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -480,6 +503,7 @@
     "exercise_template_id": "A5AC6449",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -532,6 +556,7 @@
     "exercise_template_id": "79D0BB3A",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -581,6 +606,7 @@
     "exercise_template_id": "07B38369",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -620,6 +646,7 @@
     "exercise_template_id": "BE289E45",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -659,6 +686,7 @@
     "exercise_template_id": "651F844C",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -688,6 +716,7 @@
     "exercise_template_id": "6AC96645",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -727,6 +756,7 @@
     "exercise_template_id": "94B7239B",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -779,6 +809,7 @@
     "exercise_template_id": "55E6546F",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -838,6 +869,7 @@
     "exercise_template_id": "6A6C31A5",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -877,6 +909,7 @@
     "exercise_template_id": "0393F233",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -916,6 +949,7 @@
     "exercise_template_id": "BE640BA0",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -955,6 +989,7 @@
     "exercise_template_id": "ABEC557F",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1007,6 +1042,7 @@
     "exercise_template_id": "C6272009",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1076,6 +1112,7 @@
     "exercise_template_id": "6A6C31A5",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1115,6 +1152,7 @@
     "exercise_template_id": "0393F233",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1154,6 +1192,7 @@
     "exercise_template_id": "BE640BA0",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1183,6 +1222,7 @@
     "exercise_template_id": "0B841777",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1222,6 +1262,7 @@
     "exercise_template_id": "8BAB2735",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1261,6 +1302,7 @@
     "exercise_template_id": "F1E57334",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1313,6 +1355,7 @@
     "exercise_template_id": "79D0BB3A",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1402,6 +1445,7 @@
     "exercise_template_id": "07B38369",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1451,6 +1495,7 @@
     "exercise_template_id": "BE289E45",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1490,6 +1535,7 @@
     "exercise_template_id": "7B8D84E8",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1529,6 +1575,7 @@
     "exercise_template_id": "94B7239B",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1568,6 +1615,7 @@
     "exercise_template_id": "21310F5F",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1607,6 +1655,7 @@
     "exercise_template_id": "C6C9B8A0",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1659,6 +1708,7 @@
     "exercise_template_id": "D04AC939",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1738,6 +1788,7 @@
     "exercise_template_id": "F1E57334",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1777,6 +1828,7 @@
     "exercise_template_id": "6A6C31A5",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1816,6 +1868,7 @@
     "exercise_template_id": "0B841777",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1855,6 +1908,7 @@
     "exercise_template_id": "BE640BA0",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1894,6 +1948,7 @@
     "exercise_template_id": "A5AC6449",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -1946,6 +2001,7 @@
     "exercise_template_id": "D04AC939",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2005,6 +2061,7 @@
     "exercise_template_id": "3601968B",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2054,6 +2111,7 @@
     "exercise_template_id": "55E6546F",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2103,6 +2161,7 @@
     "exercise_template_id": "06745E58",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2162,6 +2221,7 @@
     "exercise_template_id": "C6C9B8A0",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2214,6 +2274,7 @@
     "exercise_template_id": "C6272009",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2293,6 +2354,7 @@
     "exercise_template_id": "7B8D84E8",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2362,6 +2424,7 @@
     "exercise_template_id": "55E6546F",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2421,6 +2484,7 @@
     "exercise_template_id": "06745E58",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2460,6 +2524,7 @@
     "exercise_template_id": "4F5866F8",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2499,6 +2564,7 @@
     "exercise_template_id": "C6C9B8A0",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2551,6 +2617,7 @@
     "exercise_template_id": "243710DE",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2570,6 +2637,7 @@
     "exercise_template_id": "D04AC939",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2629,6 +2697,7 @@
     "exercise_template_id": "79D0BB3A",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2678,6 +2747,7 @@
     "exercise_template_id": "6A6C31A5",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2727,6 +2797,7 @@
     "exercise_template_id": "37FCC2BB",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2766,6 +2837,7 @@
     "exercise_template_id": "4F5866F8",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2805,6 +2877,7 @@
     "exercise_template_id": "98237BA2",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2844,6 +2917,7 @@
     "exercise_template_id": "7B8D84E8",
     "index": 7,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2896,6 +2970,7 @@
     "exercise_template_id": "0222DB42",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2915,6 +2990,7 @@
     "exercise_template_id": "D04AC939",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -2994,6 +3070,7 @@
     "exercise_template_id": "55E6546F",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3053,6 +3130,7 @@
     "exercise_template_id": "878CD1D0",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3092,6 +3170,7 @@
     "exercise_template_id": "B8127AD1",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3131,6 +3210,7 @@
     "exercise_template_id": "A5AC6449",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3170,6 +3250,7 @@
     "exercise_template_id": "4F5866F8",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3222,6 +3303,7 @@
     "exercise_template_id": "243710DE",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3241,6 +3323,7 @@
     "exercise_template_id": "C6272009",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3320,6 +3403,7 @@
     "exercise_template_id": "07B38369",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3359,6 +3443,7 @@
     "exercise_template_id": "0393F233",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3408,6 +3493,7 @@
     "exercise_template_id": "7EB3F7C3",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3447,6 +3533,7 @@
     "exercise_template_id": "94B7239B",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3486,6 +3573,7 @@
     "exercise_template_id": "422B08F1",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3538,6 +3626,7 @@
     "exercise_template_id": "0222DB42",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3557,6 +3646,7 @@
     "exercise_template_id": "D04AC939",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3616,6 +3706,7 @@
     "exercise_template_id": "79D0BB3A",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3665,6 +3756,7 @@
     "exercise_template_id": "6A6C31A5",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3714,6 +3806,7 @@
     "exercise_template_id": "8BAB2735",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3753,6 +3846,7 @@
     "exercise_template_id": "06745E58",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3792,6 +3886,7 @@
     "exercise_template_id": "C6C9B8A0",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3831,6 +3926,7 @@
     "exercise_template_id": "2982AA23",
     "index": 7,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3883,6 +3979,7 @@
     "exercise_template_id": "0222DB42",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3902,6 +3999,7 @@
     "exercise_template_id": "D04AC939",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -3971,6 +4069,7 @@
     "exercise_template_id": "55E6546F",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4020,6 +4119,7 @@
     "exercise_template_id": "878CD1D0",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4069,6 +4169,7 @@
     "exercise_template_id": "11A123F3",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4108,6 +4209,7 @@
     "exercise_template_id": "A5AC6449",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4147,6 +4249,7 @@
     "exercise_template_id": "EB43ADD4",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4186,6 +4289,7 @@
     "exercise_template_id": "4F5866F8",
     "index": 7,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4238,6 +4342,7 @@
     "exercise_template_id": "C6272009",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4317,6 +4422,7 @@
     "exercise_template_id": "79D0BB3A",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4386,6 +4492,7 @@
     "exercise_template_id": "0393F233",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4435,6 +4542,7 @@
     "exercise_template_id": "12017185",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4474,6 +4582,7 @@
     "exercise_template_id": "93A552C6",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4513,6 +4622,7 @@
     "exercise_template_id": "422B08F1",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4565,6 +4675,7 @@
     "exercise_template_id": "0222DB42",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4584,6 +4695,7 @@
     "exercise_template_id": "D04AC939",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4633,6 +4745,7 @@
     "exercise_template_id": "55E6546F",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4672,6 +4785,7 @@
     "exercise_template_id": "6A6C31A5",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4721,6 +4835,7 @@
     "exercise_template_id": "8BAB2735",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4750,6 +4865,7 @@
     "exercise_template_id": "93A552C6",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4789,6 +4905,7 @@
     "exercise_template_id": "BE640BA0",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4841,6 +4958,7 @@
     "exercise_template_id": "0222DB42",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4860,6 +4978,7 @@
     "exercise_template_id": "D04AC939",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -4939,6 +5058,7 @@
     "exercise_template_id": "79D0BB3A",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5008,6 +5128,7 @@
     "exercise_template_id": "0393F233",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5047,6 +5168,7 @@
     "exercise_template_id": "37FCC2BB",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5086,6 +5208,7 @@
     "exercise_template_id": "06745E58",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5125,6 +5248,7 @@
     "exercise_template_id": "C6C9B8A0",
     "index": 6,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5164,6 +5288,7 @@
     "exercise_template_id": "4F5866F8",
     "index": 7,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5206,6 +5331,7 @@
     "exercise_template_id": "0222DB42",
     "index": 0,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5225,6 +5351,7 @@
     "exercise_template_id": "C6272009",
     "index": 1,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5294,6 +5421,7 @@
     "exercise_template_id": "55E6546F",
     "index": 2,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5333,6 +5461,7 @@
     "exercise_template_id": "7B8D84E8",
     "index": 3,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5372,6 +5501,7 @@
     "exercise_template_id": "BE289E45",
     "index": 4,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
@@ -5401,6 +5531,7 @@
     "exercise_template_id": "A5AC6449",
     "index": 5,
     "notes": null,
+    "pinned_notes": [],
     "sets": [
      {
       "custom_metric": null,
