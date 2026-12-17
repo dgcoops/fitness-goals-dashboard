@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:27+00:00",
+ "generated": "2026-12-17T11:00+00:00",
  "final_day": "2027-10-17",
  "week": {
   "start": "2026-12-14",
@@ -650,7 +650,7 @@
    "current": 8100.0,
    "target": 6300.0,
    "pct": 0,
-   "pace": 11,
+   "pace": 12,
    "basis": "Starting time",
    "start_date": "2026-11-08",
    "deadline": "2027-10-10",
