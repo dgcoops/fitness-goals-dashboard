@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:00+00:00",
+ "generated": "2026-12-18T11:05+00:00",
  "final_day": "2027-10-17",
  "week": {
   "start": "2026-12-14",
@@ -40,7 +40,7 @@
      "gym_planned": false,
      "gym_done": false,
      "run_planned": true,
-     "run_done": false
+     "run_done": true
     },
     {
      "date": "2026-12-18",
@@ -485,7 +485,15 @@
   },
   {
    "date": "2026-12-17",
-   "items": []
+   "items": [
+    {
+     "kind": "run",
+     "title": "Run",
+     "name": "County Cork Running",
+     "minutes": 37,
+     "km": 6.0
+    }
+   ]
   },
   {
    "date": "2026-12-18",
@@ -512,9 +520,9 @@
    "delta": null
   },
   "distance": {
-   "value": 0,
+   "value": 6.0,
    "prev": 5.0,
-   "pct": -100
+   "pct": 20
   },
   "gym": {
    "value": 1,
@@ -560,7 +568,7 @@
    "current": 106.8,
    "target": 95.0,
    "pct": 0,
-   "pace": 11,
+   "pace": 12,
    "basis": "Withings on Mon 9 Nov",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -575,7 +583,7 @@
    "current": 26.8,
    "target": 10.0,
    "pct": 6,
-   "pace": 11,
+   "pace": 12,
    "basis": "Withings on Mon 9 Nov",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -590,7 +598,7 @@
    "current": 55.0,
    "target": 100.0,
    "pct": 25,
-   "pace": 11,
+   "pace": 12,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -605,7 +613,7 @@
    "current": 75.0,
    "target": 142.5,
    "pct": 34,
-   "pace": 11,
+   "pace": 12,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -620,7 +628,7 @@
    "current": 90.0,
    "target": 190.0,
    "pct": 23,
-   "pace": 11,
+   "pace": 12,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -635,7 +643,7 @@
    "current": 1567.0,
    "target": 1200.0,
    "pct": 39,
-   "pace": 11,
+   "pace": 12,
    "basis": "Fastest Saturday 5k on Garmin",
    "start_date": "2026-11-08",
    "deadline": "2027-10-16",
