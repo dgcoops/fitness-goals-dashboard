@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:05+00:00",
+ "generated": "2026-12-18T12:27+00:00",
  "final_day": "2027-10-17",
  "week": {
   "start": "2026-12-14",
@@ -46,7 +46,7 @@
      "date": "2026-12-18",
      "day": "Fri",
      "gym_planned": true,
-     "gym_done": false,
+     "gym_done": true,
      "run_planned": false,
      "run_done": false
     },
@@ -497,7 +497,15 @@
   },
   {
    "date": "2026-12-18",
-   "items": []
+   "items": [
+    {
+     "kind": "gym",
+     "title": "Full Body 1",
+     "minutes": 56,
+     "sets": 19,
+     "kg": 4158
+    }
+   ]
   },
   {
    "date": "2026-12-19",
@@ -525,10 +533,10 @@
    "pct": 20
   },
   "gym": {
-   "value": 1,
+   "value": 2,
    "prev": 0,
    "planned": 3,
-   "total": 12,
+   "total": 13,
    "connected": true
   },
   "lifts": [
@@ -543,18 +551,18 @@
    {
     "id": "bench",
     "name": "Bench",
-    "value": null,
+    "value": 60.0,
     "prev": null,
     "delta": null,
-    "last_known": 55.0
+    "last_known": null
    },
    {
     "id": "deadlift",
     "name": "Deadlift",
-    "value": null,
+    "value": 100.0,
     "prev": null,
     "delta": null,
-    "last_known": 90.0
+    "last_known": null
    }
   ]
  },
@@ -595,9 +603,9 @@
    "area": "Strength",
    "unit": "kg",
    "start": 40.0,
-   "current": 55.0,
+   "current": 60.0,
    "target": 100.0,
-   "pct": 25,
+   "pct": 33,
    "pace": 12,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
@@ -625,9 +633,9 @@
    "area": "Strength",
    "unit": "kg",
    "start": 60.0,
-   "current": 90.0,
+   "current": 100.0,
    "target": 190.0,
-   "pct": 23,
+   "pct": 31,
    "pace": 12,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
@@ -947,6 +955,11 @@
      "date": "2026-11-30",
      "kg": 55.0,
      "e1rm": 66.0
+    },
+    {
+     "date": "2026-12-18",
+     "kg": 60.0,
+     "e1rm": 72.0
     }
    ],
    "deadlift": [
@@ -969,6 +982,11 @@
      "date": "2026-12-02",
      "kg": 90.0,
      "e1rm": 105.0
+    },
+    {
+     "date": "2026-12-18",
+     "kg": 100.0,
+     "e1rm": 116.7
     }
    ]
   },
@@ -1009,7 +1027,7 @@
    },
    {
     "week": "2026-12-14",
-    "visits": 1
+    "visits": 2
    }
   ]
  },
