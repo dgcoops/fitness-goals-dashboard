@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:36+00:00",
+ "generated": "2026-12-26T09:40+00:00",
  "final_day": "2027-10-17",
  "week": {
   "start": "2026-12-21",
@@ -56,7 +56,7 @@
      "gym_planned": false,
      "gym_done": false,
      "run_planned": true,
-     "run_done": false
+     "run_done": true
     },
     {
      "date": "2026-12-27",
@@ -461,7 +461,15 @@
   },
   {
    "date": "2026-12-26",
-   "items": []
+   "items": [
+    {
+     "kind": "run",
+     "title": "Run",
+     "name": "St Albans Running",
+     "minutes": 38,
+     "km": 6.6
+    }
+   ]
   },
   {
    "date": "2026-12-27",
@@ -480,9 +488,9 @@
    "delta": null
   },
   "distance": {
-   "value": 0,
+   "value": 6.6,
    "prev": 6.0,
-   "pct": -100
+   "pct": 10
   },
   "gym": {
    "value": 0,
