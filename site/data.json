@@ -1,11 +1,73 @@
 {
- "generated": "2026-12-27T11:12+00:00",
+ "generated": "2026-12-28T13:15+00:00",
  "final_day": "2027-10-17",
  "week": {
-  "start": "2026-12-21",
-  "end": "2026-12-27"
+  "start": "2026-12-28",
+  "end": "2027-01-03"
  },
  "plan_weeks": [
+  {
+   "start": "2026-12-28",
+   "counts": true,
+   "days": [
+    {
+     "date": "2026-12-28",
+     "day": "Mon",
+     "gym_planned": true,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-29",
+     "day": "Tue",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-30",
+     "day": "Wed",
+     "gym_planned": true,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2026-12-31",
+     "day": "Thu",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2027-01-01",
+     "day": "Fri",
+     "gym_planned": true,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    },
+    {
+     "date": "2027-01-02",
+     "day": "Sat",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": true,
+     "run_done": false
+    },
+    {
+     "date": "2027-01-03",
+     "day": "Sun",
+     "gym_planned": false,
+     "gym_done": false,
+     "run_planned": false,
+     "run_done": false
+    }
+   ]
+  },
   {
    "start": "2026-12-21",
    "counts": true,
@@ -67,154 +129,9 @@
      "run_done": false
     }
    ]
-  },
-  {
-   "start": "2026-12-14",
-   "counts": true,
-   "days": [
-    {
-     "date": "2026-12-14",
-     "day": "Mon",
-     "gym_planned": true,
-     "gym_done": true,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-12-15",
-     "day": "Tue",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": false
-    },
-    {
-     "date": "2026-12-16",
-     "day": "Wed",
-     "gym_planned": true,
-     "gym_done": false,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-12-17",
-     "day": "Thu",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": true
-    },
-    {
-     "date": "2026-12-18",
-     "day": "Fri",
-     "gym_planned": true,
-     "gym_done": true,
-     "run_planned": false,
-     "run_done": false
-    },
-    {
-     "date": "2026-12-19",
-     "day": "Sat",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": true,
-     "run_done": false
-    },
-    {
-     "date": "2026-12-20",
-     "day": "Sun",
-     "gym_planned": false,
-     "gym_done": false,
-     "run_planned": false,
-     "run_done": false
-    }
-   ]
   }
  ],
  "calendar": [
-  {
-   "date": "2026-11-16",
-   "items": [
-    {
-     "kind": "gym",
-     "title": "Full Body 2",
-     "minutes": 47,
-     "sets": 21,
-     "kg": 4304
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "items": [
-    {
-     "kind": "run",
-     "title": "Run",
-     "name": "Bedford Running",
-     "minutes": 26,
-     "km": 4.0
-    }
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "items": [
-    {
-     "kind": "gym",
-     "title": "Full Body 3",
-     "minutes": 53,
-     "sets": 21,
-     "kg": 5249
-    }
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "items": [
-    {
-     "kind": "run",
-     "title": "Run",
-     "name": "Bedford Running",
-     "minutes": 29,
-     "km": 4.5
-    }
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "items": [
-    {
-     "kind": "gym",
-     "title": "Full Body 1",
-     "minutes": 53,
-     "sets": 22,
-     "kg": 4077
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "items": [
-    {
-     "kind": "run",
-     "title": "Run",
-     "name": "Bedford Running",
-     "minutes": 5,
-     "km": 0.7
-    },
-    {
-     "kind": "run",
-     "title": "Run",
-     "name": "Bedford Running",
-     "minutes": 26,
-     "km": 5.0
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "items": []
-  },
   {
    "date": "2026-11-23",
    "items": [
@@ -474,6 +391,34 @@
   {
    "date": "2026-12-27",
    "items": []
+  },
+  {
+   "date": "2026-12-28",
+   "items": []
+  },
+  {
+   "date": "2026-12-29",
+   "items": []
+  },
+  {
+   "date": "2026-12-30",
+   "items": []
+  },
+  {
+   "date": "2026-12-31",
+   "items": []
+  },
+  {
+   "date": "2027-01-01",
+   "items": []
+  },
+  {
+   "date": "2027-01-02",
+   "items": []
+  },
+  {
+   "date": "2027-01-03",
+   "items": []
   }
  ],
  "tiles": {
@@ -488,13 +433,13 @@
    "delta": null
   },
   "distance": {
-   "value": 6.6,
-   "prev": 6.0,
-   "pct": 10
+   "value": 0,
+   "prev": 6.6,
+   "pct": -100
   },
   "gym": {
    "value": 0,
-   "prev": 2,
+   "prev": 0,
    "planned": 3,
    "total": 13,
    "connected": true
@@ -504,7 +449,7 @@
     "id": "squat",
     "name": "Squat",
     "value": null,
-    "prev": 75.0,
+    "prev": null,
     "delta": null,
     "last_known": 75.0
    },
@@ -512,7 +457,7 @@
     "id": "bench",
     "name": "Bench",
     "value": null,
-    "prev": 60.0,
+    "prev": null,
     "delta": null,
     "last_known": 60.0
    },
@@ -520,7 +465,7 @@
     "id": "deadlift",
     "name": "Deadlift",
     "value": null,
-    "prev": 100.0,
+    "prev": null,
     "delta": null,
     "last_known": 100.0
    }
@@ -536,7 +481,7 @@
    "current": 106.8,
    "target": 95.0,
    "pct": 0,
-   "pace": 14,
+   "pace": 15,
    "basis": "Withings on Mon 9 Nov",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -551,7 +496,7 @@
    "current": 26.8,
    "target": 10.0,
    "pct": 6,
-   "pace": 14,
+   "pace": 15,
    "basis": "Withings on Mon 9 Nov",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -566,7 +511,7 @@
    "current": 60.0,
    "target": 100.0,
    "pct": 33,
-   "pace": 14,
+   "pace": 15,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -581,7 +526,7 @@
    "current": 75.0,
    "target": 142.5,
    "pct": 34,
-   "pace": 14,
+   "pace": 15,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -596,7 +541,7 @@
    "current": 100.0,
    "target": 190.0,
    "pct": 31,
-   "pace": 14,
+   "pace": 15,
    "basis": "Best logged set of 5 in Hevy",
    "start_date": "2026-11-08",
    "deadline": "2027-10-17",
@@ -611,7 +556,7 @@
    "current": 1567.0,
    "target": 1200.0,
    "pct": 39,
-   "pace": 14,
+   "pace": 15,
    "basis": "Fastest Saturday 5k on Garmin",
    "start_date": "2026-11-08",
    "deadline": "2027-10-16",
@@ -990,7 +935,7 @@
     "visits": 2
    },
    {
-    "week": "2026-12-21",
+    "week": "2026-12-28",
     "visits": 0
    }
   ]
